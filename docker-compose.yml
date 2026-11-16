@@ -1,7 +1,7 @@
 services:
-  nexus:
+  aurelia:
     build: .
-    container_name: nexus-md
+    container_name: aurelia-md
     restart: unless-stopped
 
     env_file: .env

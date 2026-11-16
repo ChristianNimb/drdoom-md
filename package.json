@@ -1,5 +1,5 @@
 {
-  "name": "nexus-md",
+  "name": "aurelia-md",
   "version": "2.0.0",
   "description": "A lightweight, multi-functional WhatsApp bot framework written in TypeScript.",
   "type": "module",
@@ -9,8 +9,8 @@
   },
   "scripts": {
     "start": "node lib/index.js",
-    "pm2": "pm2 start lib/index.js --name nexus",
-    "stop": "pm2 stop nexus"
+    "pm2": "pm2 start lib/index.js --name aurelia",
+    "stop": "pm2 stop aurelia"
   },
   "keywords": [
     "whatsapp",
