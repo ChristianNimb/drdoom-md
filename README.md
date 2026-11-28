@@ -1,8 +1,8 @@
 <p align="center">
-  <img src="assets/drdoom-default.jpg" alt="Dr. Doom MD" width="220"/>
+  <img src="assets/drdoom-default.jpg" alt="Dr. Doom" width="220"/>
 </p>
 
-<h1 align="center">Dr. Doom MD</h1>
+<h1 align="center">Dr. Doom</h1>
 
 <p align="center">
   A WhatsApp bot with a brain — AI chat, vision, voice, downloads and group tools.

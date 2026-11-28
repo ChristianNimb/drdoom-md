@@ -35,7 +35,7 @@
     "@nexus21/nexus-api": "1.1.10",
     "audio-decode": "^2.2.3",
     "axios": "^1.7.7",
-    "baileys": "^6.7.0",
+    "baileys": "^7.0.0-rc14",
     "dotenv": "^16.4.5",
     "node-cron": "^3.0.3",
     "pino": "^9.4.0",
