@@ -5,9 +5,9 @@ node_modules/
 /plugins/
 /external/
 /lib/external/
-/nexus.json
-/nexus.json.tmp
-/nexus.lock
+/drdoom.json
+/drdoom.json.tmp
+/drdoom.lock
 *.db
 *.db-journal
 *.db-wal

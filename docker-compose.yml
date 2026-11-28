@@ -1,7 +1,7 @@
 services:
-  aurelia:
+  drdoom:
     build: .
-    container_name: aurelia-md
+    container_name: drdoom-md
     restart: unless-stopped
 
     env_file: .env
@@ -12,7 +12,7 @@ services:
 
     environment:
       SESSION_DIR: session
-      DB_PATH: data/nexus.json
+      DB_PATH: data/drdoom.json
       COBALT_API_URL: http://cobalt:9000/
       YTDLP_COOKIES: /app/cookies.txt
 

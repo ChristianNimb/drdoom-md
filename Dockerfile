@@ -12,7 +12,7 @@ RUN ln -sf /app/cookies.txt /root/youtube_cookies.txt
 
 ENV NODE_ENV=production \
     SESSION_DIR=session \
-    DB_PATH=data/nexus.json
+    DB_PATH=data/drdoom.json
 
 RUN mkdir -p /app/session /app/data && chown -R 10001:10001 /app/session /app/data
 

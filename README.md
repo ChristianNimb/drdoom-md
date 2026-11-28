@@ -1,17 +1,17 @@
 <p align="center">
-  <img src="assets/aurelia-default.jpg" alt="Aurelia-MD" width="220"/>
+  <img src="assets/drdoom-default.jpg" alt="Dr. Doom MD" width="220"/>
 </p>
 
-<h1 align="center">Aurelia-MD</h1>
+<h1 align="center">Dr. Doom MD</h1>
 
 <p align="center">
   A WhatsApp bot with a brain — AI chat, vision, voice, downloads and group tools.
 </p>
 
 <p align="center">
-  <a href="https://nexus-md.duckdns.org/app"><b>➤ Deploy your bot</b></a>
+  <a href="https://dr-doom.oikio.app"><b>➤ Deploy your bot</b></a>
   &nbsp;·&nbsp;
-  <a href="https://nexus-md.duckdns.org/">Website</a>
+  <a href="https://dr-doom.oikio.app/">Website</a>
   &nbsp;·&nbsp;
   <a href="#commands">Commands</a>
   &nbsp;·&nbsp;
@@ -22,25 +22,25 @@
 
 ## Get started
 
-**1. Deploy** — open [Nexus Hosting](https://nexus-md.duckdns.org/app), create a bot, add your AI key.
+**1. Deploy** — open [Oikio](https://dr-doom.oikio.app), create a bot, add your AI key.
 A free [Groq key](https://console.groq.com/keys) is enough to run everything.
 
 **2. Link WhatsApp** — open your bot's panel and scan the QR, or enter a pairing code.
 The QR never leaves your bot; nothing is stored on any third-party server.
 
-**3. Done** — Aurelia messages you a connected card and your portable session string.
+**3. Done** — Dr. Doom messages you a connected card and your portable session string.
 Send `.menu` to see what it can do.
 
 > Keep the session string private — it *is* your WhatsApp login. Set it as `SESSION_ID`
 > to move your bot to another host without linking again. It stops working the moment
-> you unlink Aurelia from **WhatsApp → Linked devices**.
+> you unlink Dr. Doom from **WhatsApp → Linked devices**.
 
 ## Features
 
 - **AI** — chat, vision, speech-to-text and code help through any OpenAI-compatible
   provider (Groq, OpenRouter, OpenAI, local Ollama) or Claude. Configure a fallback
   and the bot fails over automatically instead of going silent.
-- **Voice** — free Edge Neural TTS, with offline Piper baked in as a fallback. Aurelia
+- **Voice** — free Edge Neural TTS, with offline Piper baked in as a fallback. Dr. Doom
   can hear voice notes and reply with its own.
 - **Media** — stickers, image and video tools, logo rendering, background removal.
 - **Downloads** — YouTube via yt-dlp; TikTok, Instagram and X through a self-hosted
@@ -56,14 +56,14 @@ Default prefix `.` — change it with `.setprefix`. Send `.menu` for the full li
 | | |
 |---|---|
 | `.menu` | every command, by category |
-| `.aurelia <question>` | ask the AI anything |
+| `.doom <question>` | ask the AI anything |
 | `.play <song>` | download audio from YouTube |
 | `.sticker` | turn a replied image or video into a sticker |
 | `.add` `.kick` `.mute` `.invite` | group administration |
 | `.setcmd <name>` | turn any replied media into your own command |
 | `.alive` `.health` | status and diagnostics |
 
-Around 180 commands across `aurelia` · `ai` · `tools` · `group` · `owner` · `media` ·
+Around 180 commands across `doom` · `ai` · `tools` · `group` · `owner` · `media` ·
 `downloader` · `fun` · `automation` · `whatsapp` · `system`.
 
 ## Self-hosting
@@ -79,10 +79,10 @@ cp cookies.txt.example cookies.txt
 docker compose up -d --build
 ```
 
-Set `AURELIA_API_KEY` in `.env`, then watch for the QR:
+Set `DRDOOM_API_KEY` in `.env`, then watch for the QR:
 
 ```bash
-docker compose logs -f aurelia
+docker compose logs -f drdoom
 ```
 
 Or open <http://localhost:3000/link> for the browser panel.
@@ -117,20 +117,18 @@ Every option is documented in [`.env.example`](.env.example). The ones that matt
 
 | Variable | Meaning |
 | --- | --- |
-| `AURELIA_API_KEY` | your AI provider key — the only required setting |
+| `DRDOOM_API_KEY` | your AI provider key — the only required setting |
 | `PREFIX` | command prefix, e.g. `.` |
 | `MODE` | `public` or `private` |
 | `OWNERS` | extra owner numbers, country code, no `+` |
-| `AURELIA_WEB_PASSWORD` | gate for the link panel — set before exposing port 3000 |
+| `DRDOOM_WEB_PASSWORD` | gate for the link panel — set before exposing port 3000 |
 | `SESSION_ID` | portable session, to move hosts without re-linking |
-
-Upgrading from Nexus? Nothing to change: old `NEXUS_*` settings, `NEXUS~` session strings, the `.nexus` command and plugins written for `nexus.command(...)` all keep working.
 
 ## Security
 
 - `.env`, `cookies.txt` and `session/` are gitignored and must stay that way.
   `session/` is your WhatsApp login — anyone with it can act as your account.
-- Set `AURELIA_WEB_PASSWORD` and put TLS in front before exposing the panel.
+- Set `DRDOOM_WEB_PASSWORD` and put TLS in front before exposing the panel.
 - Running a bot on your personal number carries a ban risk. WhatsApp does not permit
   unofficial clients; use an account you can afford to lose.
 

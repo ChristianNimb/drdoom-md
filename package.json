@@ -1,5 +1,5 @@
 {
-  "name": "aurelia-md",
+  "name": "drdoom-md",
   "version": "2.0.0",
   "description": "A lightweight, multi-functional WhatsApp bot framework written in TypeScript.",
   "type": "module",
@@ -9,8 +9,8 @@
   },
   "scripts": {
     "start": "node lib/index.js",
-    "pm2": "pm2 start lib/index.js --name aurelia",
-    "stop": "pm2 stop aurelia"
+    "pm2": "pm2 start lib/index.js --name drdoom",
+    "stop": "pm2 stop drdoom"
   },
   "keywords": [
     "whatsapp",
