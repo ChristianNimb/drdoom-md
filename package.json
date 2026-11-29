@@ -22,12 +22,12 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/ChristianNimb/nexus-md.git"
+    "url": "git+https://github.com/ChristianNimb/drdoom-md.git"
   },
   "bugs": {
-    "url": "https://github.com/ChristianNimb/nexus-md/issues"
+    "url": "https://github.com/ChristianNimb/drdoom-md/issues"
   },
-  "homepage": "https://github.com/ChristianNimb/nexus-md#readme",
+  "homepage": "https://github.com/ChristianNimb/drdoom-md#readme",
   "dependencies": {
     "@distube/ytdl-core": "^4.16.12",
     "@hapi/boom": "^10.0.1",

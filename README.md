@@ -72,8 +72,8 @@ Only needed if you'd rather not use the hosted platform. Docker is the supported
 the image bundles ffmpeg, yt-dlp, Piper voices and everything else.
 
 ```bash
-git clone https://github.com/ChristianNimb/nexus-md.git
-cd nexus-md
+git clone https://github.com/ChristianNimb/drdoom-md.git
+cd drdoom-md
 cp .env.example .env
 cp cookies.txt.example cookies.txt
 docker compose up -d --build
